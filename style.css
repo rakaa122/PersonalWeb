@@ -1042,8 +1042,7 @@ img {
     letter-spacing: -0.06em;
   }
 
-  .skill-card
-  .skill-software {
+  .skill-card{
     width: 100%;
     text-align: center;
   }
